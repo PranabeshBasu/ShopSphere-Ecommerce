@@ -4,7 +4,7 @@
 **Capstone Track:** Week 4 – Capstone Project & Deployment (Option 1: E-Commerce Web Application)
 
 ## Links (Update after Deployment)
-- **Live Frontend Deployment (Vercel):** `https://your-shopsphere-app.vercel.app`
+- **Live Frontend Deployment (Vercel):** `https://shop-sphere-ecommerce-henna.vercel.app`
 - **Live Backend API (Render):** `https://shopsphere-ecommerce-i9q2.onrender.com`
 - **Project Presentation:** Included in `/presentation/ShopSphere_Capstone_Presentation.pptx`
 
